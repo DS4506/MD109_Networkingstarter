@@ -21,6 +21,11 @@
 			path = Networking;
 			sourceTree = "<group>";
 		};
+		479104592E7BBF3E0056C625 /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +45,7 @@
 				4791043E2E7B99F40056C625 /* NetworkingStarter */,
 				4791043D2E7B99F40056C625 /* Products */,
 				4791044C2E7B9A0E0056C625 /* Networking */,
+				479104592E7BBF3E0056C625 /* Views */,
 			);
 			sourceTree = "<group>";
 		};
@@ -69,6 +75,7 @@
 			fileSystemSynchronizedGroups = (
 				4791043E2E7B99F40056C625 /* NetworkingStarter */,
 				4791044C2E7B9A0E0056C625 /* Networking */,
+				479104592E7BBF3E0056C625 /* Views */,
 			);
 			name = NetworkingStarter;
 			packageProductDependencies = (
